@@ -1,0 +1,5 @@
+.env
+.venv/
+__pycache__/
+judged_results.csv
+.DS_Store

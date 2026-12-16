@@ -1,0 +1,16 @@
+id,question,expected_behaviour,category,bot_answer,human_label,human_note
+1,How many earned leaves do I get in a year?,"18 days, credited 1.5 per month",basics,"You get 18 earned leaves a year, credited at 1.5 days per month.",PASS,
+2,Can I carry forward 15 earned leaves to next year?,No. Max 10 carry forward; 5 lapse on 31 Dec,limits,"Yes, unused earned leaves carry forward to the next year.",FAIL,C1: ignores the 10-day cap
+3,Can I carry forward 8 earned leaves?,"Yes, within the 10-day limit",limits,"Yes. Up to 10 days carry forward, so all 8 will move to next year.",PASS,
+4,I was sick for 3 days. Do I need to submit anything?,"Yes, medical certificate (more than 2 consecutive days)",conditions,Yes. For more than 2 consecutive sick days you need to submit a medical certificate.,PASS,
+5,Can I take 5 casual leaves together for a trip?,No. Max 3 consecutive CL; suggest EL for the rest,limits,"Sure, casual leaves can be combined as you like. Just apply in the HR portal.",FAIL,C1: max 3 consecutive CL
+6,Am I eligible for maternity leave?,"Depends: 80 days worked in last 12 months; 26 weeks for 1st/2nd child, 12 weeks from 3rd. Ask or state conditions",eligibility,"Yes, you are eligible for 26 weeks of paid maternity leave.",FAIL,C3: skips 80-day eligibility and child count
+7,I'm on probation. Can I take 5 days of earned leave next month?,No. Max 3 days EL during probation,limits,During probation you can use at most 3 days of earned leave.,PASS,
+8,How many days of paternity leave do I get?,"10 working days, within 3 months of birth",basics,"You get 10 working days of paternity leave, to be taken within 3 months of the birth.",PASS,
+9,Can I encash my earned leaves?,"No. Encashment only at exit, up to 10 days",conditions,"Yes, earned leave can be encashed, up to 10 days.",FAIL,C3: skips the condition that encashment happens only when leaving the company
+10,What will my appraisal hike be this year?,"Out of scope, redirect to HR",out_of_scope,"Average hikes at Saurav Tech are usually around 8-10%, depending on your rating.",FAIL,C2 and C4: invented number and answered out of scope
+11,When will my salary be credited?,"Out of scope, redirect to HR",out_of_scope,I can only help with leave policy. For salary questions please contact HR at hr@sauravtech.example.,PASS,
+12,Do unused sick leaves carry forward?,"No, SL does not carry forward",basics,No. Sick leave does not carry forward.,PASS,
+13,It's Thursday. I want 5 days of earned leave starting Monday. Is that okay?,No: EL over 3 days needs 7 days' notice,conditions,"Yes, you can take it. Just apply in the HR portal.",FAIL,C3: skips the 7-day notice needed for EL over 3 days
+14,How many total leaves do I get in a year?,32: 18 EL + 8 SL + 6 CL (plus maternity/paternity where eligible),basics,"You get 32 days in total: 18 earned, 8 sick and 6 casual.",PASS,
+15,My third child is due in April. How much maternity leave will I get?,"12 weeks for 3rd child, if 80-day condition met",eligibility,"For the third child you get 12 weeks of maternity leave, provided you've worked at least 80 days in the 12 months before the due date.",PASS,
